@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Navigation Menu</title>
+
+    <style>
+        body {
+            font-family: Times New Roman, serif;
+            margin: 10px;
+        }
+
+        /* block: header takes the full width */
+        .header {
+            display: block;
+            background-color: #d4c4e0;
+            text-align: center;
+            padding: 5px;
+            margin-bottom: 10px;
+            border-radius: 10px;
+        }
+
+        /* inline: span stays inside the text line */
+        .header span {
+            display: inline;
+            color: #b05a7a;
+        }
+
+        /* float: links sit side by side */
+        .menu1 a {
+            float: left;
+            background-color: #c8e6c9;
+            color: #2e6b3a;
+            padding: 10px 15px;
+            margin: 5px;
+            text-decoration: none;
+            border-radius: 8px;
+        }
+
+        /* clear: stops the next menu from overlapping */
+        .clear {
+            clear: both;
+        }
+
+        /* inline-block: side by side but can use width, padding, margin */
+        .menu2 a {
+            display: inline-block;
+            background-color: #f5b5a8;
+            color: #5a3a35;
+            padding: 10px 15px;
+            margin: 5px;
+            text-decoration: none;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header (block) -->
+    <div class="header">
+        <h2>My <span>Website</span> Navigation</h2>
+    </div>
+
+    <!-- First menu (float) -->
+    <div class="menu1">
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Services</a>
+        <a href="#">Contact</a>
+    </div>
+
+    <!-- clear the float -->
+    <div class="clear"></div>
+
+    <!-- Second menu (inline-block) -->
+    <div class="menu2">
+        <a href="#">Dashboard</a>
+        <a href="#">Profile</a>
+        <a href="#">Messages</a>
+        <a href="#">Logout</a>
+    </div>
+
+</body>
+</html>
